@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T04:57:19+01:00",
+  "updated": "2026-12-16T20:08:36+01:00",
   "distance_km": 100,
   "consumption": {
     "ev_kwh_min": 17,
@@ -14,12 +14,12 @@
     "ac": 1.75,
     "dc_min": 2.1,
     "dc_max": 3.11,
-    "pb95": 5.9,
+    "pb95": 5.88,
     "pb95_kind": "max",
-    "on": 6.88,
+    "on": 6.84,
     "on_kind": "max",
     "lpg": 3.84,
-    "pb98": 6.49,
+    "pb98": 6.48,
     "pb98_kind": "max",
     "h2": 69.0,
     "home": 1.04,
@@ -39,8 +39,8 @@
       "auto": true
     },
     "pb95": {
-      "name": "Monitor Polski – obwieszczenie ME z 14.12.2026",
-      "url": "https://api.sejm.gov.pl/eli/acts/MP/2026/1224/text.pdf",
+      "name": "Monitor Polski – obwieszczenie ME z 15.12.2026",
+      "url": "https://api.sejm.gov.pl/eli/acts/MP/2026/1225/text.pdf",
       "auto": true
     },
     "h2": {
@@ -49,8 +49,8 @@
       "auto": false
     },
     "on": {
-      "name": "Monitor Polski – obwieszczenie ME z 14.12.2026",
-      "url": "https://api.sejm.gov.pl/eli/acts/MP/2026/1224/text.pdf",
+      "name": "Monitor Polski – obwieszczenie ME z 15.12.2026",
+      "url": "https://api.sejm.gov.pl/eli/acts/MP/2026/1225/text.pdf",
       "auto": true
     },
     "consumption": {
@@ -74,8 +74,8 @@
       "auto": false
     },
     "pb98": {
-      "name": "Monitor Polski – obwieszczenie ME z 14.12.2026",
-      "url": "https://api.sejm.gov.pl/eli/acts/MP/2026/1224/text.pdf",
+      "name": "Monitor Polski – obwieszczenie ME z 15.12.2026",
+      "url": "https://api.sejm.gov.pl/eli/acts/MP/2026/1225/text.pdf",
       "auto": true
     }
   },
