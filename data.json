@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T16:59:46+01:00",
+  "updated": "2026-12-24T16:56:01+01:00",
   "distance_km": 100,
   "consumption": {
     "ev_kwh_min": 17,
@@ -29,12 +29,12 @@
   },
   "sources": {
     "ac": {
-      "name": "Ranking cen ładowania – elektromobilni.pl (stan na 12/11/2026)",
+      "name": "Ranking cen ładowania – elektromobilni.pl (stan na 24/12/2026)",
       "url": "https://elektromobilni.pl/ranking-cen-ladowania-w-polsce/",
       "auto": true
     },
     "dc": {
-      "name": "Ranking cen ładowania – elektromobilni.pl (stan na 12/11/2026)",
+      "name": "Ranking cen ładowania – elektromobilni.pl (stan na 24/12/2026)",
       "url": "https://elektromobilni.pl/ranking-cen-ladowania-w-polsce/",
       "auto": true
     },
@@ -59,7 +59,7 @@
       "auto": false
     },
     "lpg": {
-      "name": "AutoCentrum.pl – średnia krajowa z 23.12.2026",
+      "name": "AutoCentrum.pl – średnia krajowa z 24.12.2026",
       "url": "https://www.autocentrum.pl/paliwa/ceny-paliw/",
       "auto": true
     },
