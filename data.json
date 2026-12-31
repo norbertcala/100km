@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T19:47:44+01:00",
+  "updated": "2026-12-31T17:46:36+01:00",
   "distance_km": 100,
   "consumption": {
     "ev_kwh_min": 17,
@@ -16,9 +16,9 @@
     "dc_max": 3.11,
     "pb95": 5.92,
     "pb95_kind": "max",
-    "on": 6.91,
+    "on": 6.82,
     "on_kind": "max",
-    "lpg": 3.92,
+    "lpg": 3.88,
     "pb98": 6.55,
     "pb98_kind": "max",
     "h2": 69.0,
@@ -39,8 +39,8 @@
       "auto": true
     },
     "pb95": {
-      "name": "Monitor Polski – obwieszczenie ME z 29.12.2026",
-      "url": "https://api.sejm.gov.pl/eli/acts/MP/2026/1265/text.pdf",
+      "name": "Monitor Polski – obwieszczenie ME z 30.12.2026",
+      "url": "https://api.sejm.gov.pl/eli/acts/MP/2026/1268/text.pdf",
       "auto": true
     },
     "h2": {
@@ -49,8 +49,8 @@
       "auto": false
     },
     "on": {
-      "name": "Monitor Polski – obwieszczenie ME z 29.12.2026",
-      "url": "https://api.sejm.gov.pl/eli/acts/MP/2026/1265/text.pdf",
+      "name": "Monitor Polski – obwieszczenie ME z 30.12.2026",
+      "url": "https://api.sejm.gov.pl/eli/acts/MP/2026/1268/text.pdf",
       "auto": true
     },
     "consumption": {
@@ -59,7 +59,7 @@
       "auto": false
     },
     "lpg": {
-      "name": "AutoCentrum.pl – średnia krajowa z 30.12.2026",
+      "name": "AutoCentrum.pl – średnia krajowa z 31.12.2026",
       "url": "https://www.autocentrum.pl/paliwa/ceny-paliw/",
       "auto": true
     },
@@ -74,8 +74,8 @@
       "auto": false
     },
     "pb98": {
-      "name": "Monitor Polski – obwieszczenie ME z 29.12.2026",
-      "url": "https://api.sejm.gov.pl/eli/acts/MP/2026/1265/text.pdf",
+      "name": "Monitor Polski – obwieszczenie ME z 30.12.2026",
+      "url": "https://api.sejm.gov.pl/eli/acts/MP/2026/1268/text.pdf",
       "auto": true
     }
   },
