@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T17:46:36+01:00",
+  "updated": "2027-01-01T17:55:49+01:00",
   "distance_km": 100,
   "consumption": {
     "ev_kwh_min": 17,
@@ -59,7 +59,7 @@
       "auto": false
     },
     "lpg": {
-      "name": "AutoCentrum.pl – średnia krajowa z 31.12.2026",
+      "name": "AutoCentrum.pl – średnia krajowa z 01.01.2027",
       "url": "https://www.autocentrum.pl/paliwa/ceny-paliw/",
       "auto": true
     },
